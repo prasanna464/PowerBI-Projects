@@ -193,7 +193,7 @@ This page explores transaction volume, transaction value, success and failure st
 - Transaction channel performance table.
 - Channel, transaction year, and transaction type slicers.
 
-![Transaction Analysis](Assets/Transactions_Page.webp)
+![Transaction Analysis](Assets/Transactions_Page.png)
 
 ### 5. Loan Analysis
 
