@@ -122,7 +122,7 @@ The executive page gives a consolidated view of the bank's customer base, accoun
 - Loan status distribution.
 - Year slicer.
 
-![Executive Overview](assets/Executive_Overview.png)
+![Executive Overview](Assets/Executive_Overview.png)
 
 ### 2. Customer Analysis
 
@@ -146,7 +146,7 @@ This page focuses on customer demographics, financial profile, segmentation, and
 - Customer age distribution.
 - Segment and city slicers.
 
-![Customer Analysis](assets/Customer_Page.png)
+![Customer Analysis](Assets/Customer_Page.png)
 
 ### 3. Account Analysis
 
@@ -169,7 +169,7 @@ This page analyses the account portfolio, account status, account opening patter
 - Top 10 branches by account balance.
 - Account type and status slicers.
 
-![Account Analysis](assets/Accounts_Page.png)
+![Account Analysis](Assets/Accounts_Page.png)
 
 ### 4. Transaction Analysis
 
@@ -193,7 +193,7 @@ This page explores transaction volume, transaction value, success and failure st
 - Transaction channel performance table.
 - Channel, transaction year, and transaction type slicers.
 
-![Transaction Analysis](assets/Transactions_Page.webp)
+![Transaction Analysis](Assets/Transactions_Page.webp)
 
 ### 5. Loan Analysis
 
@@ -217,7 +217,7 @@ This page evaluates the loan portfolio, disbursement trend, loan types, outstand
 - Loan risk analysis using interest rate and outstanding balance.
 - Loan type, purpose, and loan status slicers.
 
-![Loan Analysis](assets/Loans_Page.png)
+![Loan Analysis](Assets/Loans_Page.png)
 
 ### 6. Card Usage Analysis
 
@@ -243,7 +243,7 @@ This page explores debit and credit card distribution, active card metrics, cred
 - Card count by network and type.
 - Card type and network slicers.
 
-![Card Usage Analysis](assets/Card_Usage.png)
+![Card Usage Analysis](Assets/Card_Usage.png)
 
 ---
 
